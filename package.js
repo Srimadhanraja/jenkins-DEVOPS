@@ -1,0 +1,8 @@
+{
+  "name": "jenkins-DEVOPS",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "echo Build Success",
+    "test": "echo Test Success"
+  }
+}
