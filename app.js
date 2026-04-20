@@ -1,1 +1,1 @@
-console.log("CI working again-2");
+console.log("Demo trigger working");
